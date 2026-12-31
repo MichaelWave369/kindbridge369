@@ -63,6 +63,12 @@ The v0.2 pass makes the homepage feel more like a usable table-side toolkit:
 - **Crisis-to-Calm** — non-medical grounding flow for choosing the next safe step.
 - **Community Receipts** — a transparent board for needs, promises, progress, delivery, unknowns, and disputes.
 
+## Optional local practice workbenches
+
+ElderTech now links to [KeyPath](public/workbenches/keypath/index.html), a keyboard practice exercise on its own fixed inert browser widgets, and [AccessPrint](public/workbenches/accessprint/index.html), an original large-type everyday checklist editor. The Print Shelf also links to AccessPrint. Neither assesses disability, certifies accessibility or readability, makes medical recommendations, or performs real system automation. They open in separate tabs, keep separate in-memory state, and provide explicit manual backups. They do not share data with KindBridge or Pocket Plan, replace the existing packets, or automatically print anything.
+
+The original MIT notices and standalone test suites are retained. Run the integration checks with `node --test tests/workbenches.test.mjs`; the existing static build remains `npm run build`.
+
 ## Claim boundary
 
 KindBridge369 is not legal, medical, financial, mental-health, emergency, or professional advice. It is a discovery and organization tool. It helps people prepare, ask better questions, and find the next safe step.
