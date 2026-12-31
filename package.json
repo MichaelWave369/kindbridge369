@@ -5,6 +5,7 @@
   "type": "module",
   "homepage": "https://michaelwave369.github.io/kindbridge369/",
   "scripts": {
+    "test": "node --test tests/workbenches.test.mjs",
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview"
