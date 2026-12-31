@@ -434,6 +434,19 @@ export default function App() {
             copy="Technology should not make people feel foolish. These cards turn scary digital moments into calm routines."
           />
           <SimpleCardGrid cards={elderTechCards} />
+          <div className="cards two-card-grid" aria-label="Optional local practice workbenches">
+            <article className="card">
+              <h3>KeyPath: keyboard practice</h3>
+              <p>Try Tab and Shift+Tab in a fixed practice area, and record what you notice. This does not test a person, another site, or accessibility compliance.</p>
+              <a href={import.meta.env.BASE_URL + 'workbenches/keypath/index.html'} target="_blank" rel="noopener noreferrer">Open keyboard practice (new tab)</a>
+            </article>
+            <article className="card">
+              <h3>AccessPrint: large-type routine cards</h3>
+              <p>Write your own everyday checklist, choose text size, and preview a print layout. No medical guidance or readability certification.</p>
+              <a href={import.meta.env.BASE_URL + 'workbenches/accessprint/index.html'} target="_blank" rel="noopener noreferrer">Open routine card editor (new tab)</a>
+            </article>
+            <p>Each workbench has separate local session data and manual backups. Nothing is shared automatically with KindBridge or Pocket Plan.</p>
+          </div>
         </section>
       )}
 
